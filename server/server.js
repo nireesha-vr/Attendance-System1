@@ -2,12 +2,13 @@ const express = require("express");
 
 const app = express();
 
-// Home route
+// Home Route
 app.get("/", (req, res) => {
-    res.send("Cloud Attendance Management System");
+    res.send("Cloud Attendance Management System Backend is Running!");
 });
 
-// Start the server
-app.listen(5000, () => {
-    console.log("Server is running on http://localhost:5000");
+const PORT = 5000;
+
+app.listen(PORT, () => {
+    console.log(`Server is running on http://localhost:${PORT}`);
 });
